@@ -764,7 +764,7 @@ st.markdown(
 @st.cache_resource
 def load_model():
     return tf.keras.models.load_model(
-        "model/food_model_43.keras",
+        "food_model_43.keras",
         compile=False,
         safe_mode=False,
         custom_objects={
