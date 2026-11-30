@@ -775,7 +775,7 @@ def load_model():
 
 @st.cache_data
 def load_class_names():
-    with open("model/class_names_43.txt", "r") as file:
+    with open("class_names_43.txt", "r") as file:
         return file.read().splitlines()
 
 
